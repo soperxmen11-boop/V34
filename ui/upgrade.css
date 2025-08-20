@@ -37,8 +37,8 @@ button:active{transform:scale(.98);} /* KIDS PRO UPGRADE */
 .kp-hidden{ display:none !important; }
 .kp-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.45); opacity:0; transition:opacity .22s ease; z-index:70; }
 .kp-overlay.kp-show{ opacity:1; }
-.kp-popup{ position:fixed; z-index:71; top:50%; left:50%; transform:translate(-50%,-50%) scale(.9); opacity:0; transition:opacity .22s ease, transform .22s ease; width:min(92vw, 420px); background:var(--kp-bg); border:2px solid var(--kp-border); border-radius:18px; box-shadow:var(--kp-shadow); padding:18px; text-align:center; color:var(--kp-ink); }
-.kp-popup.kp-show{ opacity:1; transform:translate(-50%,-50%) scale(1); }
+
+
 /* header */
 .kp-pop-head{ display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:8px; }
 .kp-badge{ width:56px; height:56px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, var(--kp-blue), var(--kp-yellow)); border:2px solid var(--kp-border); }
@@ -57,28 +57,18 @@ button:active{transform:scale(.98);} /* KIDS PRO UPGRADE */
 .kp-btn-ghost{ background:#fff; color:#111827; border-color:var(--kp-border); }
 .kp-btn-ghost:focus{ outline:3px solid #bfdbfe; }
 /* states */
-.kp-popup.passed .kp-badge{ background:linear-gradient(135deg, var(--kp-green), #b1f0cf); }
-.kp-popup.passed .kp-title{ color:var(--kp-green-ink); }
-.kp-popup.failed .kp-badge{ background:linear-gradient(135deg, var(--kp-red), #ffb4b4); }
-.kp-popup.failed .kp-title{ color:var(--kp-red-ink); }
-@media (prefers-reduced-motion: reduce){ .kp-popup, .kp-overlay{ transition:none; } }
+
+
+
+
+@media (prefers-reduced-motion: reduce){  }
 
 
 
 /* KIDS PRO UPGRADE: duration controls in menu */
-.kp-duration{ display:flex; align-items:center; justify-content:center; gap:10px; margin:14px auto 8px; }
-.kp-duration-title{ font-weight:900; }
-.kp-duration-options{ display:flex; gap:8px; }
-.kp-dur{ min-height:44px; min-width:72px; padding:.5rem .85rem; border-radius:12px; border:2px solid var(--kp-border); background:#fff; font-weight:900; cursor:pointer; }
-.kp-dur[aria-pressed="true"]{ color:#fff; background:linear-gradient(135deg, var(--kp-blue), var(--kp-yellow)); border-color:transparent; }
-.kp-dur:focus{ outline:3px solid #bfdbfe; }
 
-/* KIDS PRO UPGRADE: Result Popup styling */
-.kp-popup{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);
-  background:#fff;color:#000;padding:20px;border-radius:12px;
-  box-shadow:0 0 14px rgba(0,0,0,.4);z-index:1001;max-width:320px;}
-.kp-popup h2{margin-top:0;font-size:1.4rem;font-weight:bold;}
-.kp-popup-buttons{display:flex;justify-content:space-around;margin-top:12px;}
-.kp-popup-buttons button{padding:8px 14px;border:none;border-radius:8px;cursor:pointer;font-weight:700;}
-#resultOverlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:1000;}
-.kp-hidden{display:none !important;}
+
+
+
+
+
