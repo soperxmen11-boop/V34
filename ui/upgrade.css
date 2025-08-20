@@ -1,0 +1,84 @@
+/* KIDS PRO UPGRADE */
+:root{--space-1:.375rem;--space-2:.75rem;--space-3:1rem;--space-4:1.25rem;--radius-xl:16px;--shadow-1:0 6px 16px rgba(0,0,0,.15);--brand-1:#6c5ce7;--brand-2:#00d2d3;--ok:#2ecc71;--warn:#e67e22;--danger:#e74c3c;--text-strong:#1a1a1a;--text-muted:#4b5563;--focus:#111827;}
+*{box-sizing:border-box;}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,"Noto Sans",sans-serif;color:var(--text-strong);-webkit-tap-highlight-color:transparent;} /* KIDS PRO UPGRADE */
+button,.button{min-height:48px;padding:.75rem 1.25rem;border-radius:16px;border:0;font-weight:700;letter-spacing:.25px;box-shadow:0 6px 16px rgba(0,0,0,.15);transition:transform .12s ease,opacity .12s ease;outline:none;}
+button:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;} /* KIDS PRO UPGRADE */
+.btn-primary{background:linear-gradient(135deg,var(--brand-1),#8a7cf0);color:#fff;}
+.btn-secondary{background:linear-gradient(135deg,#0ea5e9,var(--brand-2));color:#072b35;}
+button:active{transform:scale(.98);} /* KIDS PRO UPGRADE */
+.toolbar,.panel,.popup{background:#fff;border-radius:16px;box-shadow:0 6px 16px rgba(0,0,0,.15);padding:1rem;}
+/* KIDS PRO UPGRADE: timer styles removed */
+/* KIDS PRO UPGRADE: timer styles removed */
+.hidden{display:none!important;}
+@media(min-width:768px){.toolbar{padding:1.25rem;}}
+#time,#timer{display:none;} /* KIDS PRO UPGRADE: hide duplicate text timer */
+
+
+/* KIDS PRO UPGRADE: circle timer left layout */
+.panel, .play-row { display:flex; align-items:center; gap:12px; }
+.play-area{ flex:1; }
+.timer-circle{ width:90px; height:90px; margin:0 8px 0 0; position:relative; flex:0 0 90px; }
+.timer-ring{ transform:rotate(-90deg); width:100%; height:100%; }
+.timer-ring__bg{ fill:none; stroke:#e5e7eb; stroke-width:10; opacity:.6; }
+.timer-ring__fg{ fill:none; stroke:#4f46e5; stroke-width:10; stroke-linecap:round; stroke-dasharray:339.292; stroke-dashoffset:0; transition:stroke-dashoffset .2s linear; }
+.timer-center{ position:absolute; inset:0; display:grid; place-items:center; pointer-events:none; }
+.timer-label{ font-weight:800; font-size:18px; }
+/* color buckets */
+.timer-ring__fg.ok{ stroke:#16a34a; }    /* green */
+.timer-ring__fg.warn{ stroke:#f59e0b; }  /* yellow */
+.timer-ring__fg.crit{ stroke:#ef4444; }  /* red */
+
+
+
+/* KIDS PRO UPGRADE: Kids palette */
+:root{ --kp-green:#22c55e; --kp-green-ink:#065f46; --kp-red:#ef4444; --kp-red-ink:#7f1d1d; --kp-blue:#60a5fa; --kp-yellow:#fde047; --kp-bg:#ffffff; --kp-ink:#111827; --kp-border:#e5e7eb; --kp-shadow:0 14px 40px rgba(0,0,0,.14); }
+/* base */
+.kp-hidden{ display:none !important; }
+.kp-overlay{ position:fixed; inset:0; background:rgba(0,0,0,.45); opacity:0; transition:opacity .22s ease; z-index:70; }
+.kp-overlay.kp-show{ opacity:1; }
+.kp-popup{ position:fixed; z-index:71; top:50%; left:50%; transform:translate(-50%,-50%) scale(.9); opacity:0; transition:opacity .22s ease, transform .22s ease; width:min(92vw, 420px); background:var(--kp-bg); border:2px solid var(--kp-border); border-radius:18px; box-shadow:var(--kp-shadow); padding:18px; text-align:center; color:var(--kp-ink); }
+.kp-popup.kp-show{ opacity:1; transform:translate(-50%,-50%) scale(1); }
+/* header */
+.kp-pop-head{ display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:8px; }
+.kp-badge{ width:56px; height:56px; border-radius:14px; display:grid; place-items:center; background:linear-gradient(135deg, var(--kp-blue), var(--kp-yellow)); border:2px solid var(--kp-border); }
+.kp-title{ font-size:22px; font-weight:900; margin:0; }
+/* body */
+.kp-pop-msg{ margin:6px 0 14px; font-weight:700; }
+.kp-stats-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:8px 0 14px; }
+.kp-stat{ background:linear-gradient(180deg,#fff, #f8fafc); border:2px solid var(--kp-border); border-radius:12px; padding:8px 6px; }
+.kp-stat-label{ display:block; font-size:12px; color:#6b7280; font-weight:700; }
+.kp-stat-value{ display:block; font-size:18px; font-weight:900; }
+/* actions */
+.kp-pop-actions{ display:flex; gap:12px; justify-content:center; }
+.kp-btn{ min-height:48px; padding:.7rem 1.1rem; border-radius:14px; font-weight:900; border:2px solid transparent; cursor:pointer; }
+.kp-btn-primary{ color:#fff; background:linear-gradient(135deg, var(--kp-green), #8bffb0); border-color:rgba(0,0,0,.02); }
+.kp-btn-primary:focus{ outline:3px solid #bbf7d0; }
+.kp-btn-ghost{ background:#fff; color:#111827; border-color:var(--kp-border); }
+.kp-btn-ghost:focus{ outline:3px solid #bfdbfe; }
+/* states */
+.kp-popup.passed .kp-badge{ background:linear-gradient(135deg, var(--kp-green), #b1f0cf); }
+.kp-popup.passed .kp-title{ color:var(--kp-green-ink); }
+.kp-popup.failed .kp-badge{ background:linear-gradient(135deg, var(--kp-red), #ffb4b4); }
+.kp-popup.failed .kp-title{ color:var(--kp-red-ink); }
+@media (prefers-reduced-motion: reduce){ .kp-popup, .kp-overlay{ transition:none; } }
+
+
+
+/* KIDS PRO UPGRADE: duration controls in menu */
+.kp-duration{ display:flex; align-items:center; justify-content:center; gap:10px; margin:14px auto 8px; }
+.kp-duration-title{ font-weight:900; }
+.kp-duration-options{ display:flex; gap:8px; }
+.kp-dur{ min-height:44px; min-width:72px; padding:.5rem .85rem; border-radius:12px; border:2px solid var(--kp-border); background:#fff; font-weight:900; cursor:pointer; }
+.kp-dur[aria-pressed="true"]{ color:#fff; background:linear-gradient(135deg, var(--kp-blue), var(--kp-yellow)); border-color:transparent; }
+.kp-dur:focus{ outline:3px solid #bfdbfe; }
+
+/* KIDS PRO UPGRADE: Result Popup styling */
+.kp-popup{position:fixed;top:40%;left:50%;transform:translate(-50%,-50%);
+  background:#fff;color:#000;padding:20px;border-radius:12px;
+  box-shadow:0 0 14px rgba(0,0,0,.4);z-index:1001;max-width:320px;}
+.kp-popup h2{margin-top:0;font-size:1.4rem;font-weight:bold;}
+.kp-popup-buttons{display:flex;justify-content:space-around;margin-top:12px;}
+.kp-popup-buttons button{padding:8px 14px;border:none;border-radius:8px;cursor:pointer;font-weight:700;}
+#resultOverlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:1000;}
+.kp-hidden{display:none !important;}
